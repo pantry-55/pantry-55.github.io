@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swaad &amp; Soul | Homemade Granola, Spiced Nuts &amp; Mukhwas</title>
+<meta name="description" content="Homemade in small batches by a mom in her own kitchen: Oat So Royal granola, Royal Nut Rush spiced nuts and Date Night mukhwas. Roasted in pure ghee, no preservatives. Order on WhatsApp.">
+<meta name="theme-color" content="#263F2D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Swaad & Soul · Made at home. Made with soul.">
+<meta property="og:description" content="Homemade granola, spiced nuts and mukhwas, roasted in pure ghee in small batches. Order on WhatsApp.">
+<meta property="og:image" content="https://soulswaad-ui.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23263F2D'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23D9B866' text-anchor='middle'%3E%26%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Swaad & Soul","description":"Homemade granola, spiced nuts and mukhwas, made in small batches in a home kitchen.","sameAs":["https://www.instagram.com/swaad.andsoul/"]}
+</script>
+<style>
+/* Kitchen Ledger, same system as the labels: ivory paper, forest ink, ghee gold,
+   a red-ruled ledger margin, Caslon for print, typewriter for kitchen entries. */
+:root {
+  --paper: #F3EDE0;
+  --paper-2: #EAE2D0;
+  --ink: #263F2D;
+  --ink-soft: #55665A;
+  --gold: #94712F;
+  --rule: rgba(38, 63, 45, .18);
+  --ledger: #9E3F27;
+  --granola: #965B18;
+  --nuts: #9E3F27;
+  --mukh: #6E2B3A;
+  --display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
+  --text: "Libre Caslon Text", Georgia, serif;
+  --mono: "Courier Prime", "Courier New", monospace;
+  --gutter: max(20px, env(safe-area-inset-left, 0px));
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img, svg { max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* ledger margin: double red rule down the page on wider screens */
+@media (min-width: 760px) {
+  body::before { content: ""; position: fixed; top: 0; bottom: 0; left: 34px; width: 5px; z-index: 0; pointer-events: none;
+    border-left: 2px solid var(--ledger); border-right: 1px solid var(--ledger); opacity: .55; }
+}
+.wrap { position: relative; max-width: 1080px; margin: 0 auto; padding-left: max(var(--gutter), 20px); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 760px) { .wrap { padding-left: 72px; padding-right: 40px; } }
+
+.mono { font-family: var(--mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.eyebrow { font-family: var(--mono); font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ledger); font-weight: 700; }
+h1, h2, h3 { font-weight: 400; text-wrap: balance; margin: 0; }
+h2 { font-family: var(--display); font-size: clamp(2rem, 5vw, 3rem); line-height: 1.05; }
+p { margin: 0 0 1rem; max-width: 62ch; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--mono); font-weight: 700; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase;
+  text-decoration: none; padding: .85rem 1.25rem; border-radius: 2px; border: 1.5px solid var(--ink); transition: background .15s, color .15s; }
+.btn-solid { background: var(--ink); color: var(--paper); }
+.btn-solid:hover { background: #1b2f21; }
+.btn-line { color: var(--ink); }
+.btn-line:hover { background: var(--paper-2); }
+.btn svg { width: 1.1em; height: 1.1em; flex: none; }
+
+/* header */
+.top { border-bottom: 1px solid var(--gold); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+.wm { font-family: var(--display); font-size: 1.6rem; line-height: 1; text-decoration: none; white-space: nowrap; }
+.wm i { font-family: var(--text); color: var(--gold); }
+.nav { display: none; gap: 1.6rem; }
+.nav a { text-decoration: none; font-family: var(--mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.nav a:hover { color: var(--gold); }
+@media (min-width: 900px) { .nav { display: flex; } }
+.top .btn { padding: .6rem .9rem; font-size: .75rem; }
+
+/* hero */
+.hero .wrap { display: grid; gap: 2.5rem; padding-block: 3.5rem 3rem; align-items: center; }
+@media (min-width: 900px) { .hero .wrap { grid-template-columns: 1.25fr .75fr; padding-block: 5.5rem 5rem; } }
+.hero h1 { font-family: var(--display); font-size: clamp(2.9rem, 8.5vw, 5.6rem); line-height: .98; margin: .9rem 0 1.4rem; letter-spacing: -.01em; }
+.hero h1 em { font-style: normal; }
+.hero .lede { font-size: 1.15rem; color: var(--ink-soft); }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 1.6rem; }
+.facts { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; color: var(--ink-soft); }
+.hero-art { position: relative; justify-self: center; width: min(360px, 80vw); aspect-ratio: 1; }
+.hero-art .stamp { position: absolute; inset: 0; color: var(--ledger); transform: rotate(-9deg); }
+.hero-art .stamp svg { width: 100%; height: 100%; }
+
+/* ledger rows */
+.section { padding-block: 4.5rem; border-top: 1px solid var(--rule); }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; margin-bottom: 2.2rem; }
+.section-head p { margin: 0; color: var(--ink-soft); }
+.ledger { border-top: 1px solid var(--ink); }
+.ledger-row { display: grid; grid-template-columns: 1fr; gap: .2rem 2rem; padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+@media (min-width: 700px) { .ledger-row { grid-template-columns: 13rem 1fr; } }
+.ledger-row dt { font-family: var(--mono); font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ledger); padding-top: .25rem; }
+.ledger-row dd { margin: 0; font-size: 1.2rem; }
+
+/* products */
+.menu { display: grid; gap: 1.5rem; }
+@media (min-width: 900px) { .menu { grid-template-columns: repeat(3, 1fr); } }
+.prod { position: relative; background: #F7F2E7; border: 1px solid var(--rule); padding: 1.6rem 1.5rem 1.5rem 2.6rem; display: flex; flex-direction: column; min-width: 0; }
+.prod::before { content: ""; position: absolute; top: 0; bottom: 0; left: 1rem; width: 4px; border-left: 2px solid var(--acc); border-right: 1px solid var(--acc); }
+.prod.granola { --acc: var(--granola); } .prod.nuts { --acc: var(--nuts); } .prod.mukh { --acc: var(--mukh); }
+.prod .no { display: flex; justify-content: space-between; border-bottom: 1px solid var(--gold); padding-bottom: .6rem; }
+.prod .art { height: 190px; display: grid; place-items: center; margin: 1rem 0 .4rem; }
+.prod .art svg { height: 100%; width: auto; }
+.prod h3 { font-family: var(--display); font-size: 2.3rem; line-height: 1; }
+.prod .kind { font-style: italic; color: var(--acc); font-size: 1.1rem; margin: .4rem 0 .9rem; }
+.prod p { font-size: 1rem; }
+.prod .inside { color: var(--ink-soft); margin-bottom: 1.1rem; }
+.sizes { list-style: none; padding: 0; margin: 0 0 1.3rem; border-top: 1px solid var(--rule); }
+.sizes li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--rule); font-family: var(--mono); font-size: .9rem; }
+.prod .btn { margin-top: auto; justify-content: center; }
+.ill .wash { fill: var(--gold); fill-opacity: .3; stroke: none; }
+.ill .line { fill: none; stroke: var(--ink); stroke-width: .5; stroke-linecap: round; stroke-linejoin: round; }
+.ill .fine { stroke-width: .32; }
+
+/* gifting */
+.gifts { display: grid; gap: 0; border-top: 1px solid var(--ink); }
+@media (min-width: 760px) { .gifts { grid-template-columns: 1fr 1fr; column-gap: 3rem; } }
+.gift { padding: 1.3rem 0; border-bottom: 1px solid var(--rule); }
+.gift h3 { font-family: var(--display); font-size: 1.55rem; margin-bottom: .3rem; }
+.gift p { margin: 0; color: var(--ink-soft); }
+.after { margin-top: 2rem; }
+
+/* story */
+.story .wrap { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 900px) { .story .wrap { grid-template-columns: 1fr 1.2fr; } }
+.story blockquote { margin: 0; font-family: var(--display); font-size: clamp(1.9rem, 4.5vw, 2.9rem); line-height: 1.12; }
+.story blockquote em { font-style: normal; }
+.story .body p { font-size: 1.12rem; }
+
+/* steps */
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 1.5rem; }
+@media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+.steps li { counter-increment: s; border-top: 1px solid var(--ink); padding-top: 1rem; }
+.steps li::before { content: "0" counter(s); display: block; font-family: var(--mono); font-weight: 700; color: var(--ledger); letter-spacing: .1em; margin-bottom: .5rem; }
+.steps h3 { font-family: var(--display); font-size: 1.6rem; margin-bottom: .4rem; }
+.steps p { color: var(--ink-soft); margin: 0; }
+
+/* instagram band */
+.insta { background: var(--ink); color: var(--paper); }
+.insta .wrap { padding-block: 3.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.insta h2 { color: var(--paper); }
+.insta h2 em { font-style: normal; color: #D9B866; }
+.insta .btn { border-color: var(--paper); color: var(--paper); }
+.insta .btn:hover { background: rgba(243, 237, 224, .1); }
+
+footer .wrap { padding-block: 2.5rem 7rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: baseline; color: var(--ink-soft); }
+@media (min-width: 760px) { footer .wrap { padding-bottom: 2.5rem; } }
+footer a { text-decoration: none; }
+footer a:hover { color: var(--gold); }
+.links { display: flex; gap: 1.5rem; }
+
+/* sticky order bar on phones */
+.orderbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: .7rem max(16px, env(safe-area-inset-right, 0px)) calc(.7rem + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  background: rgba(243, 237, 224, .96); border-top: 1px solid var(--gold); }
+.orderbar .btn { width: 100%; justify-content: center; }
+@media (min-width: 760px) { .orderbar { display: none; } }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-5 4v-14Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.5" cy="10.5" r="1.1" fill="currentColor"/><circle cx="12" cy="10.5" r="1.1" fill="currentColor"/><circle cx="15.5" cy="10.5" r="1.1" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="wm" href="#">Swaad <i>&amp;</i> Soul</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#promise">Promise</a><a href="#menu">Menu</a><a href="#gifting">Gifting</a><a href="#story">Our story</a><a href="#order">How to order</a>
+    </nav>
+    <a class="btn btn-solid" data-wa href="#order"><svg><use href="#chat"/></svg>Order</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Homemade in small batches · Est. 2026</div>
+      <h1>Made at home.<br><em>Made with soul.</em></h1>
+      <p class="lede">Granola, spiced nuts and mukhwas, roasted slowly in pure ghee by a mom in her own kitchen. Made fresh, packed by hand, with nothing added that she wouldn't give her own family.</p>
+      <div class="ctas">
+        <a class="btn btn-solid" data-wa href="#order"><svg><use href="#chat"/></svg>Order on WhatsApp</a>
+        <a class="btn btn-line" href="#menu">See the menu</a>
+      </div>
+      <div class="facts mono"><span>Pure ghee</span><span>No preservatives</span><span>No maida</span><span>Made fresh</span></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="stamp"><svg viewBox="-12 -12 24 24">
+        <defs><path id="hs" d="M0 7.4A7.4 7.4 0 1 1 0 -7.4A7.4 7.4 0 1 1 0 7.4"/></defs>
+        <circle r="11" fill="none" stroke="currentColor" stroke-width=".55"/><circle r="9.7" fill="none" stroke="currentColor" stroke-width=".22"/><circle r="5.5" fill="none" stroke="currentColor" stroke-width=".22"/>
+        <text font-family="Courier Prime, monospace" font-weight="700" font-size="2.25" letter-spacing=".35" fill="currentColor"><textPath href="#hs" textLength="45.6" lengthAdjust="spacing">MADE AT HOME • SMALL BATCH •</textPath></text>
+        <text y="-1.1" font-family="Courier Prime, monospace" font-weight="700" font-size="1.7" text-anchor="middle" letter-spacing=".3" fill="currentColor">EST.</text>
+        <text y="2.4" font-family="Courier Prime, monospace" font-weight="700" font-size="3.1" text-anchor="middle" fill="currentColor">2026</text>
+      </svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="promise">
+  <div class="wrap">
+    <div class="section-head"><h2>The Homemade Promise</h2><p>Five things that will never change.</p></div>
+    <dl class="ledger">
+      <div class="ledger-row"><dt>Kitchen</dt><dd>Made in our home kitchen. Never in a factory.</dd></div>
+      <div class="ledger-row"><dt>Batch</dt><dd>Made fresh in small batches, not stocked for months.</dd></div>
+      <div class="ledger-row"><dt>Ingredients</dt><dd>The same ingredients we give our own family.</dd></div>
+      <div class="ledger-row"><dt>Nothing added</dt><dd>No preservatives, no maida, no refined oil.</dd></div>
+      <div class="ledger-row"><dt>Packed</dt><dd>Packed by hand, with a note from Mummy.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head"><h2>The Menu</h2><p>Three recipes, each perfected at home for years.</p></div>
+    <div class="menu">
+
+      <article class="prod granola">
+        <div class="no mono"><span>No. 01</span><span>Breakfast</span></div>
+        <div class="art"><svg class="ill" viewBox="0 0 60 80" aria-hidden="true">
+          <g class="wash" transform="translate(.9 .9)">
+            <path transform="translate(38.6 4.6) rotate(-22)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(21.8 11) rotate(20)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(42.5 20) rotate(-16)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(19.6 27) rotate(15)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(40 33.4) rotate(-11)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(22.4 41.5) rotate(9) scale(.9)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path d="M30.14 61C35.5 55.5 42 52.5 50.5 49.5C43.5 54.8 37 58.8 30.2 63.6Z"/>
+            <path d="M30.2 67C24 63.2 17.5 61.8 9.5 61.4C16.8 63.8 23.2 66.6 30.2 69.6Z"/>
+          </g>
+          <g class="line">
+            <path d="M30 78C31 60 28 40 33 6"/><path d="M33 6Q36 3 38.6 4.6"/><path d="M32.3 11Q26.5 7.5 21.8 11"/><path d="M31.25 20.4Q37.5 16 42.5 20"/><path d="M30.7 27Q24.5 23.2 19.6 27"/><path d="M30.34 33.1Q36 29.5 40 33.4"/><path d="M30.07 40.85Q25.5 38 22.4 41.5"/>
+            <path transform="translate(38.6 4.6) rotate(-22)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(21.8 11) rotate(20)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(42.5 20) rotate(-16)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(19.6 27) rotate(15)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(40 33.4) rotate(-11)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <path transform="translate(22.4 41.5) rotate(9) scale(.9)" d="M0 0C2.6 3 2.9 8 0 12.5C-2.9 8 -2.6 3 0 0Z"/>
+            <g class="fine">
+              <path transform="translate(38.6 4.6) rotate(-22)" d="M0 2.6V10.2"/><path transform="translate(21.8 11) rotate(20)" d="M0 2.6V10.2"/><path transform="translate(42.5 20) rotate(-16)" d="M0 2.6V10.2"/><path transform="translate(19.6 27) rotate(15)" d="M0 2.6V10.2"/><path transform="translate(40 33.4) rotate(-11)" d="M0 2.6V10.2"/><path transform="translate(22.4 41.5) rotate(9) scale(.9)" d="M0 2.6V10.2"/>
+              <path d="M30.2 62.3C37 57.3 43.2 53.6 49.6 50"/><path d="M30.2 68.3C23.5 65 17 63 10.4 61.7"/>
+            </g>
+            <path d="M30.14 61C35.5 55.5 42 52.5 50.5 49.5C43.5 54.8 37 58.8 30.2 63.6"/><path d="M30.2 67C24 63.2 17.5 61.8 9.5 61.4C16.8 63.8 23.2 66.6 30.2 69.6"/>
+          </g>
+        </svg></div>
+        <h3>Oat So Royal</h3>
+        <div class="kind">Ghee-toasted granola</div>
+        <p>A crunchy breakfast of oats and ragi with almonds, cashews, seeds and cranberries, toasted in pure ghee with a pinch of cinnamon.</p>
+        <p class="inside mono">Oats · Ragi · Almonds · Cranberries</p>
+        <ul class="sizes"><li><span>250 g jar</span><span class="price"></span></li><li><span>500 g refill</span><span class="price"></span></li></ul>
+        <a class="btn btn-solid" data-wa="Hi Swaad & Soul! I'd like to order Oat So Royal granola. Size: ___ Quantity: ___ My area: ___" href="#order"><svg><use href="#chat"/></svg>Order Oat So Royal</a>
+      </article>
+
+      <article class="prod nuts">
+        <div class="no mono"><span>No. 02</span><span>Teatime</span></div>
+        <div class="art"><svg class="ill" viewBox="0 0 60 80" aria-hidden="true">
+          <g class="wash" transform="translate(.9 .9)">
+            <path transform="translate(30 21) rotate(-22) scale(1.35)" d="M0 -13C5 -8.5 7.5 1 5 8C3.2 12.5 -3.2 12.5 -5 8C-7.5 1 -5 -8.5 0 -13Z"/>
+            <path transform="translate(17 50) rotate(-20) scale(1.4)" d="M-6.5 7C-10.5 5 -11 -3 -7 -7.5C-3.5 -11 3 -10.5 6.5 -6.5C9 -3.5 9 1.5 7.4 4.6C6.6 6 5.2 6.2 5 5C5.8 2.6 5.6 -.6 3.6 -2.8C1.4 -5 -2.6 -4.6 -3.8 -2C-4.8 .2 -3.8 3 -3 4.6C-2.4 6.4 -4.2 8 -6.5 7Z"/>
+            <path transform="translate(46 48) rotate(28) scale(1.3)" d="M0 -8C3.8 -8 5 -2 4.3 3C3.6 7.5 1.5 9 0 9C-1.5 9 -3.6 7.5 -4.3 3C-5 -2 -3.8 -8 0 -8Z"/>
+            <path transform="translate(32 69) rotate(10) scale(1.35)" d="M-3.6 -1.6C-3 -3.8 1.2 -4.4 3 -2.6C4.6 -1 4.2 2.2 2.4 3.4C.4 4.6 -2.6 4 -3.6 2C-4.2 .8 -4 -.6 -3.6 -1.6Z"/>
+          </g>
+          <g class="line">
+            <path transform="translate(30 21) rotate(-22) scale(1.35)" d="M0 -13C5 -8.5 7.5 1 5 8C3.2 12.5 -3.2 12.5 -5 8C-7.5 1 -5 -8.5 0 -13Z"/>
+            <path transform="translate(17 50) rotate(-20) scale(1.4)" d="M-6.5 7C-10.5 5 -11 -3 -7 -7.5C-3.5 -11 3 -10.5 6.5 -6.5C9 -3.5 9 1.5 7.4 4.6C6.6 6 5.2 6.2 5 5C5.8 2.6 5.6 -.6 3.6 -2.8C1.4 -5 -2.6 -4.6 -3.8 -2C-4.8 .2 -3.8 3 -3 4.6C-2.4 6.4 -4.2 8 -6.5 7Z"/>
+            <path transform="translate(46 48) rotate(28) scale(1.3)" d="M0 -8C3.8 -8 5 -2 4.3 3C3.6 7.5 1.5 9 0 9C-1.5 9 -3.6 7.5 -4.3 3C-5 -2 -3.8 -8 0 -8Z"/>
+            <path transform="translate(32 69) rotate(10) scale(1.35)" d="M-3.6 -1.6C-3 -3.8 1.2 -4.4 3 -2.6C4.6 -1 4.2 2.2 2.4 3.4C.4 4.6 -2.6 4 -3.6 2C-4.2 .8 -4 -.6 -3.6 -1.6Z"/>
+            <path transform="translate(47 69) rotate(-30) scale(1.25)" d="M0 -4.5C1.8 -4.5 2.4 -.5 1.6 2.5C1 4.2 -1 4.2 -1.6 2.5C-2.4 -.5 -1.8 -4.5 0 -4.5Z"/>
+            <g class="fine">
+              <path transform="translate(30 21) rotate(-22) scale(1.35)" d="M-2 -6C-2.8 -1 -2.6 4 -1.4 9M1.8 -5C2.8 0 2.6 5 1.6 9.5M0 -9.5C-.4 -7 .3 -5 0 -3"/>
+              <path transform="translate(17 50) rotate(-20) scale(1.4)" d="M-7.6 4C-9.4 -1.6 -6.2 -7.2 -.6 -8.2"/>
+              <path transform="translate(46 48) rotate(28) scale(1.3)" d="M0 -6.3C2.7 -6.3 3.5 -1.6 3 2.6C2.5 6.2 1 7.3 0 7.3C-1 7.3 -2.5 6.2 -3 2.6C-3.5 -1.6 -2.7 -6.3 0 -6.3ZM-.8 -8.2L0 -9.4L.8 -8.2"/>
+              <path transform="translate(32 69) rotate(10) scale(1.35)" d="M-2.2 -1.4C-1 -.4 .6 -1.2 1.8 -.2M-2.4 1.4C-1.2 2.2 .6 1.6 1.6 2.6M.4 -3.2C.8 -2.4 .4 -1.8 .8 -1.2"/>
+              <path transform="translate(47 69) rotate(-30) scale(1.25)" d="M0 -3.6V3"/>
+            </g>
+          </g>
+        </svg></div>
+        <h3>Royal Nut Rush</h3>
+        <div class="kind">Spiced roasted nuts &amp; seeds</div>
+        <p>No poha, no sev. Just cashews, almonds, pistachios, walnuts, three kinds of seeds and two kinds of raisins, slow-roasted in pure ghee with chaat masala.</p>
+        <p class="inside mono">4 Nuts · 3 Seeds · 2 Raisins</p>
+        <ul class="sizes"><li><span>200 g pouch</span><span class="price"></span></li><li><span>400 g pouch</span><span class="price"></span></li></ul>
+        <a class="btn btn-solid" data-wa="Hi Swaad & Soul! I'd like to order Royal Nut Rush. Size: ___ Quantity: ___ My area: ___" href="#order"><svg><use href="#chat"/></svg>Order Royal Nut Rush</a>
+      </article>
+
+      <article class="prod mukh">
+        <div class="no mono"><span>No. 03</span><span>After meals</span></div>
+        <div class="art"><svg class="ill" viewBox="0 0 60 80" aria-hidden="true">
+          <g class="wash" transform="translate(.9 .9)">
+            <path transform="translate(23 29) rotate(-18) scale(1.45)" d="M0 -11.6C3.9 -11.8 5.6 -6.4 5.5 .6C5.4 7.4 3.4 11.8 .2 11.9C-3.1 12 -5.3 7.6 -5.5 1C-5.7 -6 -4 -11.4 0 -11.6Z"/>
+            <path transform="translate(40 42) rotate(24) scale(1.3)" d="M0 -11.6C3.9 -11.8 5.6 -6.4 5.5 .6C5.4 7.4 3.4 11.8 .2 11.9C-3.1 12 -5.3 7.6 -5.5 1C-5.7 -6 -4 -11.4 0 -11.6Z"/>
+            <path transform="translate(20 65) rotate(72) scale(1)" d="M0 -13C5 -8.5 7.5 1 5 8C3.2 12.5 -3.2 12.5 -5 8C-7.5 1 -5 -8.5 0 -13Z"/>
+            <path transform="translate(44 65) rotate(-12) scale(1.3)" d="M-4.8 2.6L-3.6 -2.6C-1.2 -3.6 1.4 -3.6 3.8 -2.4L4.8 2.6C1.6 3.6 -1.6 3.6 -4.8 2.6Z"/>
+          </g>
+          <g class="line">
+            <path transform="translate(44 65) rotate(-12) scale(1.3)" d="M-4.8 2.6L-3.6 -2.6C-1.2 -3.6 1.4 -3.6 3.8 -2.4L4.8 2.6C1.6 3.6 -1.6 3.6 -4.8 2.6Z"/>
+            <path class="fine" transform="translate(44 65) rotate(-12) scale(1.3)" d="M-4.4 1.2C-1.4 2 1.4 2 4.4 1.2"/>
+            <path transform="translate(23 29) rotate(-18) scale(1.45)" d="M0 -11.6C3.9 -11.8 5.6 -6.4 5.5 .6C5.4 7.4 3.4 11.8 .2 11.9C-3.1 12 -5.3 7.6 -5.5 1C-5.7 -6 -4 -11.4 0 -11.6Z"/>
+            <path transform="translate(40 42) rotate(24) scale(1.3)" d="M0 -11.6C3.9 -11.8 5.6 -6.4 5.5 .6C5.4 7.4 3.4 11.8 .2 11.9C-3.1 12 -5.3 7.6 -5.5 1C-5.7 -6 -4 -11.4 0 -11.6Z"/>
+            <path transform="translate(20 65) rotate(72) scale(1)" d="M0 -13C5 -8.5 7.5 1 5 8C3.2 12.5 -3.2 12.5 -5 8C-7.5 1 -5 -8.5 0 -13Z"/>
+            <g class="fine">
+              <path transform="translate(23 29) rotate(-18) scale(1.45)" d="M-3.2 -5.5C-3.8 -2 -3.4 2.5 -2.4 6.5M-1 -8.4C-.4 -6.6 -1 -4.8 -.4 -3.2M2.6 -3.6C3.4 0 3.2 4.4 2 8.2M.2 1.2C.8 3.6 .4 6 -.4 8.6M-2.4 -10.6Q-1.2 -9.6 0 -10.6Q1.2 -9.6 2.4 -10.6M0 -11.6V-13.2"/>
+              <path transform="translate(40 42) rotate(24) scale(1.3)" d="M-3.2 -5.5C-3.8 -2 -3.4 2.5 -2.4 6.5M-1 -8.4C-.4 -6.6 -1 -4.8 -.4 -3.2M2.6 -3.6C3.4 0 3.2 4.4 2 8.2M.2 1.2C.8 3.6 .4 6 -.4 8.6M-2.4 -10.6Q-1.2 -9.6 0 -10.6Q1.2 -9.6 2.4 -10.6M0 -11.6V-13.2"/>
+              <path transform="translate(20 65) rotate(72) scale(1)" d="M-2 -6C-2.8 -1 -2.6 4 -1.4 9M1.8 -5C2.8 0 2.6 5 1.6 9.5M0 -9.5C-.4 -7 .3 -5 0 -3"/>
+            </g>
+          </g>
+        </svg></div>
+        <h3>Date Night</h3>
+        <div class="kind">Date, almond &amp; coconut mukhwas</div>
+        <p>Three ingredients: dried dates, almonds and dried coconut. Sweet from the dates alone. The after-meal treat, and a favourite for wedding return gifts.</p>
+        <p class="inside mono">3 Ingredients · After meals</p>
+        <ul class="sizes"><li><span>100 g jar</span><span class="price"></span></li><li><span>25 g wedding potli</span><span class="price"></span></li></ul>
+        <a class="btn btn-solid" data-wa="Hi Swaad & Soul! I'd like to order Date Night mukhwas. Size: ___ Quantity: ___ My area: ___" href="#order"><svg><use href="#chat"/></svg>Order Date Night</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gifting">
+  <div class="wrap">
+    <div class="section-head"><h2>Gifting &amp; Weddings</h2><p>Homemade makes the gift. We pack every box by hand.</p></div>
+    <div class="gifts">
+      <div class="gift"><h3>Swaad Sampler</h3><p>One small pack of each recipe. The easiest first order, and a lovely thank-you.</p></div>
+      <div class="gift"><h3>Celebration Hamper</h3><p>Oat So Royal, Royal Nut Rush and Date Night together, with a handwritten card.</p></div>
+      <div class="gift"><h3>Wedding Mukhwas</h3><p>Date Night potlis or mini boxes with the couple's names. Book at least 10 days ahead.</p></div>
+      <div class="gift"><h3>Office Gifting</h3><p>Samplers or hampers with your company's sticker, for New Year, Diwali and client gifts.</p></div>
+    </div>
+    <div class="after"><a class="btn btn-line" data-wa="Hi Swaad & Soul! I'd like to plan a gift order. Occasion: ___ Number of boxes: ___ Date needed: ___" href="#order"><svg><use href="#chat"/></svg>Plan a gift order</a></div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap">
+    <blockquote>At 55, our mom turned her kitchen into <em>Swaad &amp; Soul.</em></blockquote>
+    <div class="body">
+      <p>For years she made granola, mukhwas and her famous spiced nuts for the family, roasting everything slowly in pure ghee. Friends kept asking for jars. In 2026 she decided to share them.</p>
+      <p>Nothing about the recipes changed. Every pack is still made in our home kitchen, in small batches, by her. We just help with the labels.</p>
+      <p class="mono" style="color:var(--ledger)">From Mummy's kitchen to yours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="order">
+  <div class="wrap">
+    <div class="section-head"><h2>How to order</h2><p>No app, no account. Just a message.</p></div>
+    <ol class="steps">
+      <li><h3>Message us</h3><p>Tell us what you'd like and your area on WhatsApp. We reply with the total.</p></li>
+      <li><h3>Pay by UPI</h3><p>Pay with any UPI app and send us the screenshot.</p></li>
+      <li><h3>Fresh &amp; delivered</h3><p>We make your batch, pack it by hand and deliver it locally or send it by courier.</p></li>
+    </ol>
+    <div class="after"><a class="btn btn-solid" data-wa href="#order"><svg><use href="#chat"/></svg>Start your order</a></div>
+  </div>
+</section>
+
+<section class="insta">
+  <div class="wrap">
+    <h2>Watch the kitchen <em>@swaad.andsoul</em></h2>
+    <a class="btn" href="https://www.instagram.com/swaad.andsoul/" target="_blank" rel="noopener">Follow on Instagram</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="wm" href="#">Swaad <i>&amp;</i> Soul</a>
+    <div class="links mono"><a data-wa href="#order">WhatsApp</a><a href="https://www.instagram.com/swaad.andsoul/" target="_blank" rel="noopener">Instagram</a></div>
+    <div class="mono">Homemade in India · © 2026</div>
+  </div>
+</footer>
+
+<div class="orderbar"><a class="btn btn-solid" data-wa href="#order"><svg><use href="#chat"/></svg>Order on WhatsApp</a></div>
+
+<script>
+// The one setting to change before publishing: her WhatsApp Business number, country code first, digits only.
+var WHATSAPP = '91XXXXXXXXXX';
+var DEFAULT_MSG = "Hi Swaad & Soul! I'd like to place an order.";
+var HAS_NUMBER = /^\d{10,15}$/.test(WHATSAPP);
+document.querySelectorAll('[data-wa]').forEach(function (a) {
+  // shortcut: until the WhatsApp number is set, order buttons open an Instagram DM instead
+  a.href = HAS_NUMBER ? 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(a.getAttribute('data-wa') || DEFAULT_MSG)
+                      : 'https://ig.me/m/swaad.andsoul';
+  a.target = '_blank'; a.rel = 'noopener';
+});
+</script>
+</body>
+</html>
